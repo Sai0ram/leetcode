@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/Sai0ram/leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sai0ram/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Sai0ram/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0049-group-anagrams](https://github.com/Sai0ram/leetcode/tree/master/0049-group-anagrams) |
 ## String
 |  |
 | ------- |
@@ -15,6 +16,7 @@
 | [0020-valid-parentheses](https://github.com/Sai0ram/leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Sai0ram/leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Sai0ram/leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/Sai0ram/leetcode/tree/master/0049-group-anagrams) |
 ## Sliding Window
 |  |
 | ------- |
@@ -35,6 +37,7 @@
 | [0045-jump-game-ii](https://github.com/Sai0ram/leetcode/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/Sai0ram/leetcode/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/Sai0ram/leetcode/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/Sai0ram/leetcode/tree/master/0049-group-anagrams) |
 ## Linked List
 |  |
 | ------- |
@@ -73,6 +76,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Sai0ram/leetcode/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/Sai0ram/leetcode/tree/master/0049-group-anagrams) |
 ## Backtracking
 |  |
 | ------- |
