@@ -43,6 +43,7 @@
 | [0055-jump-game](https://github.com/Sai0ram/leetcode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Sai0ram/leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/Sai0ram/leetcode/tree/master/0057-insert-interval) |
+| [0064-minimum-path-sum](https://github.com/Sai0ram/leetcode/tree/master/0064-minimum-path-sum) |
 ## Linked List
 |  |
 | ------- |
@@ -115,6 +116,7 @@
 | [0053-maximum-subarray](https://github.com/Sai0ram/leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Sai0ram/leetcode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Sai0ram/leetcode/tree/master/0062-unique-paths) |
+| [0064-minimum-path-sum](https://github.com/Sai0ram/leetcode/tree/master/0064-minimum-path-sum) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -147,6 +149,7 @@
 | ------- |
 | [0048-rotate-image](https://github.com/Sai0ram/leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Sai0ram/leetcode/tree/master/0054-spiral-matrix) |
+| [0064-minimum-path-sum](https://github.com/Sai0ram/leetcode/tree/master/0064-minimum-path-sum) |
 ## Simulation
 |  |
 | ------- |
