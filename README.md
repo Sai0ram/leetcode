@@ -34,6 +34,7 @@
 | [0042-trapping-rain-water](https://github.com/Sai0ram/leetcode/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Sai0ram/leetcode/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/Sai0ram/leetcode/tree/master/0046-permutations) |
+| [0048-rotate-image](https://github.com/Sai0ram/leetcode/tree/master/0048-rotate-image) |
 ## Linked List
 |  |
 | ------- |
@@ -48,6 +49,7 @@
 | [0002-add-two-numbers](https://github.com/Sai0ram/leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Sai0ram/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Sai0ram/leetcode/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/Sai0ram/leetcode/tree/master/0048-rotate-image) |
 ## Recursion
 |  |
 | ------- |
@@ -124,4 +126,8 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Sai0ram/leetcode/tree/master/0042-trapping-rain-water) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/Sai0ram/leetcode/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
