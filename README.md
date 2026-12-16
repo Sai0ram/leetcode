@@ -41,6 +41,7 @@
 | [0053-maximum-subarray](https://github.com/Sai0ram/leetcode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Sai0ram/leetcode/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Sai0ram/leetcode/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/Sai0ram/leetcode/tree/master/0056-merge-intervals) |
 ## Linked List
 |  |
 | ------- |
@@ -81,6 +82,7 @@
 | ------- |
 | [0015-3sum](https://github.com/Sai0ram/leetcode/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/Sai0ram/leetcode/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/Sai0ram/leetcode/tree/master/0056-merge-intervals) |
 ## Backtracking
 |  |
 | ------- |
@@ -146,4 +148,8 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Sai0ram/leetcode/tree/master/0054-spiral-matrix) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/Sai0ram/leetcode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
