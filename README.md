@@ -58,6 +58,7 @@
 | [0007-reverse-integer](https://github.com/Sai0ram/leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Sai0ram/leetcode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/Sai0ram/leetcode/tree/master/0048-rotate-image) |
+| [0062-unique-paths](https://github.com/Sai0ram/leetcode/tree/master/0062-unique-paths) |
 ## Recursion
 |  |
 | ------- |
@@ -113,6 +114,7 @@
 | [0045-jump-game-ii](https://github.com/Sai0ram/leetcode/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Sai0ram/leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Sai0ram/leetcode/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/Sai0ram/leetcode/tree/master/0062-unique-paths) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -153,4 +155,8 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Sai0ram/leetcode/tree/master/0056-merge-intervals) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Sai0ram/leetcode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
