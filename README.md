@@ -60,6 +60,7 @@
 | [0009-palindrome-number](https://github.com/Sai0ram/leetcode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/Sai0ram/leetcode/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/Sai0ram/leetcode/tree/master/0062-unique-paths) |
+| [0070-climbing-stairs](https://github.com/Sai0ram/leetcode/tree/master/0070-climbing-stairs) |
 ## Recursion
 |  |
 | ------- |
@@ -117,6 +118,7 @@
 | [0055-jump-game](https://github.com/Sai0ram/leetcode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Sai0ram/leetcode/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/Sai0ram/leetcode/tree/master/0064-minimum-path-sum) |
+| [0070-climbing-stairs](https://github.com/Sai0ram/leetcode/tree/master/0070-climbing-stairs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -162,4 +164,8 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Sai0ram/leetcode/tree/master/0062-unique-paths) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Sai0ram/leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
