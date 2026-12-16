@@ -51,6 +51,7 @@
 | [0074-search-a-2d-matrix](https://github.com/Sai0ram/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Sai0ram/leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Sai0ram/leetcode/tree/master/0078-subsets) |
+| [0088-merge-sorted-array](https://github.com/Sai0ram/leetcode/tree/master/0088-merge-sorted-array) |
 ## Linked List
 |  |
 | ------- |
@@ -83,6 +84,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sai0ram/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Sai0ram/leetcode/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Sai0ram/leetcode/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Sai0ram/leetcode/tree/master/0088-merge-sorted-array) |
 ## Greedy
 |  |
 | ------- |
@@ -96,6 +98,7 @@
 | [0049-group-anagrams](https://github.com/Sai0ram/leetcode/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Sai0ram/leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Sai0ram/leetcode/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/Sai0ram/leetcode/tree/master/0088-merge-sorted-array) |
 ## Backtracking
 |  |
 | ------- |
