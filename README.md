@@ -31,6 +31,7 @@
 | [0035-search-insert-position](https://github.com/Sai0ram/leetcode/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/Sai0ram/leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Sai0ram/leetcode/tree/master/0040-combination-sum-ii) |
+| [0042-trapping-rain-water](https://github.com/Sai0ram/leetcode/tree/master/0042-trapping-rain-water) |
 ## Linked List
 |  |
 | ------- |
@@ -58,6 +59,7 @@
 | [0015-3sum](https://github.com/Sai0ram/leetcode/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Sai0ram/leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sai0ram/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/Sai0ram/leetcode/tree/master/0042-trapping-rain-water) |
 ## Greedy
 |  |
 | ------- |
@@ -78,6 +80,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/Sai0ram/leetcode/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Sai0ram/leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Sai0ram/leetcode/tree/master/0042-trapping-rain-water) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -89,6 +92,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/Sai0ram/leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Sai0ram/leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Sai0ram/leetcode/tree/master/0042-trapping-rain-water) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -111,4 +115,8 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Sai0ram/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Sai0ram/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Sai0ram/leetcode/tree/master/0035-search-insert-position) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Sai0ram/leetcode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
