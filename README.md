@@ -8,6 +8,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sai0ram/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Sai0ram/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0049-group-anagrams](https://github.com/Sai0ram/leetcode/tree/master/0049-group-anagrams) |
+| [0076-minimum-window-substring](https://github.com/Sai0ram/leetcode/tree/master/0076-minimum-window-substring) |
 ## String
 |  |
 | ------- |
@@ -18,10 +19,12 @@
 | [0032-longest-valid-parentheses](https://github.com/Sai0ram/leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Sai0ram/leetcode/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/Sai0ram/leetcode/tree/master/0072-edit-distance) |
+| [0076-minimum-window-substring](https://github.com/Sai0ram/leetcode/tree/master/0076-minimum-window-substring) |
 ## Sliding Window
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sai0ram/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0076-minimum-window-substring](https://github.com/Sai0ram/leetcode/tree/master/0076-minimum-window-substring) |
 ## Array
 |  |
 | ------- |
