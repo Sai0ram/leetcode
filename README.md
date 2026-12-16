@@ -50,6 +50,7 @@
 | [0064-minimum-path-sum](https://github.com/Sai0ram/leetcode/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/Sai0ram/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Sai0ram/leetcode/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/Sai0ram/leetcode/tree/master/0078-subsets) |
 ## Linked List
 |  |
 | ------- |
@@ -103,6 +104,7 @@
 | [0039-combination-sum](https://github.com/Sai0ram/leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Sai0ram/leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Sai0ram/leetcode/tree/master/0046-permutations) |
+| [0078-subsets](https://github.com/Sai0ram/leetcode/tree/master/0078-subsets) |
 ## Stack
 |  |
 | ------- |
@@ -184,4 +186,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Sai0ram/leetcode/tree/master/0075-sort-colors) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Sai0ram/leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
