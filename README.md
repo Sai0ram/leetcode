@@ -18,6 +18,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Sai0ram/leetcode/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/Sai0ram/leetcode/tree/master/0011-container-with-most-water) |
 ## Linked List
 |  |
 | ------- |
@@ -32,4 +33,12 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Sai0ram/leetcode/tree/master/0002-add-two-numbers) |
+## Two Pointers
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Sai0ram/leetcode/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Sai0ram/leetcode/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
